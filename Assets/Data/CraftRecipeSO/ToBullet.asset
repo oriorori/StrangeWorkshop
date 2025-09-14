@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95bcec3a9d0f6bd42b08d2e6f73b5994, type: 3}
+  m_Name: ToBullet
+  m_EditorClassIdentifier: 
+  inputs:
+  - {fileID: 11400000, guid: f79526215eb859244af80e3adb3c3d34, type: 2}
+  - {fileID: 11400000, guid: 1a5968ddb0d5d23479c9f1f02a331dd2, type: 2}
+  output: {fileID: 11400000, guid: 04392cfaaf5449f45a2abb2e013d378f, type: 2}
+  craftNumberOfTimes: 5
+  craftRecipeUI: {fileID: 8409750582007153381, guid: 1b3ea4c2bfc33f844bb58c43d6ee5166,
+    type: 3}
+  craftRecipeIcon: {fileID: 21300000, guid: 5f5a67981da5e1b48a5b8b7e29f8fbe0, type: 3}
+  craftRecipeName: "\uCD1D\uC54C"

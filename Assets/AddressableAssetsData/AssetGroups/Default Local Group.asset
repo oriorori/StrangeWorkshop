@@ -1,0 +1,170 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: ce7fd60e045593145b168f4fc3657b6b
+  m_SerializeEntries:
+  - m_GUID: 0142e3264e217414dbf775fc7b6f8245
+    m_Address: data/ui/common
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04a4595d7f145f54bb4ff79e93ae7018
+    m_Address: events/game/boss_end
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08244c1cb6deb984ea0145cc2c0cb2a4
+    m_Address: prefabs/enemy/spell_field
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0f3fcd37d78e96044b76b4e77399b211
+    m_Address: events/barrier/destroyed
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 23526a88fb12eba44be6df73f8465d8d
+    m_Address: events/game/wave_clear
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27cd494195e67784bb381d36d355edfc
+    m_Address: events/game/state_changed
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2917c4bef95c3264ba35dc44b237042c
+    m_Address: prefabs/turret/turret_mortar
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3321b19b2f084494280028cf7f74adc2
+    m_Address: data/recipes/Process
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33c8b3ec670faa4429e33589396cc604
+    m_Address: prefabs/turret/turret_missile
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b9c5148ef9ed07488fe1e2fda941a5f
+    m_Address: data/quest/questlist
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 423e087e4852d5c4889e9fff8d1726dc
+    m_Address: prefabs/turrets/loot_bot
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4f8aa402ab57eca42a0f76e04e985218
+    m_Address: data/recipes/Craft
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 50e460daf762c9a4e900fb3b42e2558e
+    m_Address: prefabs/turret/turret_gun
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52a7ec28c384f98488d9ef1e3ad96651
+    m_Address: prefabs/enemy/throw_sword
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71fec69487acef041bc81adeb9d74df1
+    m_Address: events/game/enemy_spawn
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c4c16c8fd3514e488e8ddc788158dba
+    m_Address: events/game/wave_start
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8851c842adf6d854696238653be65c37
+    m_Address: prefabs/turret/turret_missiledouble
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95fb969472859134f8b9acda449c2652
+    m_Address: data/barrier/stat
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a483a96a27e15a444a3e36edd253a780
+    m_Address: data/fx/sfxloader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6880f713df919e49bca6e6b8835913d
+    m_Address: events/counter/recipe_selected
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6ed4c7d74dbc7e499ac6322d84e22d1
+    m_Address: data/kits/repairkit
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c11132ab267656e4ca77c7c112e2cc84
+    m_Address: data/chapters/chapter_list
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ca8868471576f334faa629099e01a963
+    m_Address: events/game/command_complete
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d55f248cca58fd04eb3e83be8cd9c833
+    m_Address: data/chapters/chapter_1
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd6c9b279d60a094eaebbd0b986559bc
+    m_Address: events/barrier/damaged
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eed6fc212966cca41bb81e554f4be65f
+    m_Address: data/drops/dropitems
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f700a46a6e8ce474187d6947ebe33bdd
+    m_Address: data/fx/vfxloader
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fde2db5b18db17e49a3aa318de4d8de8
+    m_Address: data/player/stats
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fec3669208f840c4ebcced89043d4b28
+    m_Address: data/ui/chapter_recipe
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 92d102a8dfb08f04db59e4e3517fb950, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5b3b69aca4ce1da42a4b7cc28acb9fa1, type: 2}
+    - {fileID: 11400000, guid: 1324adb5c0e448547bef20bb6f3dbf55, type: 2}
